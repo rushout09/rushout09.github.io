@@ -15,7 +15,7 @@ permalink: /books/the-greatest-salesman-in-the-world.html
 </style>
 
 <h2 class="book-title">The Greatest Salesman in the World: my notes</h2>
-<p class="book-meta"><a href="https://www.goodreads.com/book/show/356896.The_Greatest_Salesman_in_the_World">Og Mandino</a> · the ten scrolls, one point each · <a href="{{ '/assets/pdfs/the-ten-scrolls.pdf' | relative_url }}">PDF</a></p>
+<p class="book-meta"><a href="https://www.goodreads.com/book/show/356896.The_Greatest_Salesman_in_the_World">Og Mandino</a> · the ten scrolls, one point each</p>
 
 <ol class="scrolls">
   <li><strong>Build good habits.</strong> Habits run your life, so swap bad ones for good. Read each scroll three times a day for 30 days before moving to the next one.</li>
