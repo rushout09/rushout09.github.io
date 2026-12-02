@@ -26,6 +26,6 @@ permalink: /books/the-greatest-salesman-in-the-world.html
   <li><strong>Master your emotions.</strong> Moods come and go, but your work shouldn't depend on them. When you feel low, push harder.</li>
   <li><strong>Laugh at the world.</strong> Laugh at yourself and your troubles. Good and bad both pass, so don't take either too seriously.</li>
   <li><strong>Multiply your value a hundredfold.</strong> Set goals much higher than you think you can reach, and keep raising the bar once you hit them.</li>
-  <li><strong>Act now.</strong> Plans and dreams are worth nothing until you act. Procrastination kills success.</li>
+  <li><strong>Act now.</strong> The fire you feel today won't be there tomorrow.</li>
   <li><strong>Pray for guidance.</strong> Don't ask God for gold or success. Ask for the direction and strength to earn them.</li>
 </ol>

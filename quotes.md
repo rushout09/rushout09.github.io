@@ -53,3 +53,19 @@ permalink: /quotes.html
   <blockquote>“You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction.”</blockquote>
   <figcaption>Bhagavad Gita, <cite>2.47</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“We are what we repeatedly do. Excellence, then, is not an act, but a habit.”</blockquote>
+  <figcaption>Will Durant, summing up Aristotle, <cite>The Story of Philosophy</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“The cowards never started and the weak died along the way.”</blockquote>
+  <figcaption>Phil Knight, <cite>Shoe Dog</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“A person is made of their beliefs. As he believes, so he is.<br><br>So do your work steady in yourself, letting go of attachment, being same in success and in failure. This evenness of mind is called yoga.<br><br>Hold pleasure and pain, gain and loss, victory and defeat as one, and do what is yours to do.<br><br>On this path no effort is ever lost. For one who does good, there is no ruin, in this world or the next.”</blockquote>
+  <figcaption>Bhagavad Gita, <cite>17.3, 2.48, 2.38, 2.40 and 6.40</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“No man ever steps in the same river twice, for it's not the same river and he's not the same man.”</blockquote>
+  <figcaption>Heraclitus</figcaption>
+</figure>
