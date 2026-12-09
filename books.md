@@ -1,12 +1,12 @@
 ---
-title: "Books and movies"
+title: "Books, movies and podcasts"
 layout: default
 permalink: /books.html
 ---
 
 <p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a></p>
 
-## Books and movies
+## Books, movies and podcasts
 
 ### Books
 
@@ -27,3 +27,7 @@ permalink: /books.html
 - [Swades](https://letterboxd.com/film/swades/), 2004.
 - [The Social Network](https://letterboxd.com/film/the-social-network/), 2010.
 - [The Week Of](https://letterboxd.com/film/the-week-of/), 2018.
+
+### Podcasts
+
+- [Acquired, Lockheed Martin](https://acquired.fm/episodes/lockheed-martin), Ben Gilbert and David Rosenthal. [My notes]({{ '/notes/acquired-lockheed-martin.html' | relative_url }}).
