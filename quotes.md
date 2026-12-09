@@ -8,7 +8,8 @@ permalink: /quotes.html
 
 <style>
   .entry { margin: 0; padding: 2rem 0; border-top: 1px solid #ececec; }
-  h2 + .entry { border-top: none; padding-top: 0.75rem; }
+  h2 + .entry, h3 + .entry { border-top: none; padding-top: 0.75rem; }
+  h3 { margin-top: 2.5rem; }
   .entry blockquote { margin: 0; padding: 0; border: none; color: var(--text);
     font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; line-height: 1.65; }
   .entry figcaption { margin-top: 0.9rem; font-size: 0.85rem; letter-spacing: 0.02em; color: var(--muted); }
@@ -17,41 +18,19 @@ permalink: /quotes.html
 
 ## Quotes
 
-<figure class="entry">
-  <blockquote>“We didn't choose this room or this music, but now that we're here, let's dance.”</blockquote>
-  <figcaption>Stephen King</figcaption>
-</figure>
+### Doing the work
+
 <figure class="entry">
   <blockquote>“There are always plenty of rivals to our work. We are always falling in love or quarrelling, looking for jobs or fearing to lose them, getting ill and recovering, following public affairs. If we let ourselves, we shall always be waiting for some distraction or other to end before we can really get down to our work. The only people who achieve much are those who want knowledge so badly that they seek it while the conditions are still unfavourable. Favourable conditions never come.”</blockquote>
   <figcaption>C. S. Lewis, <cite>Learning in War-Time</cite></figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“Let everything happen to you: beauty and terror. Just keep going. No feeling is final.”</blockquote>
-  <figcaption>Rainer Maria Rilke, <cite>Book of Hours</cite></figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“Sometimes all you need is twenty seconds of insane courage.”</blockquote>
-  <figcaption>Benjamin Mee, <cite>We Bought a Zoo</cite></figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“You accept the fate you think you deserve.”</blockquote>
-  <figcaption>After Stephen Chbosky's “We accept the love we think we deserve”</figcaption>
 </figure>
 <figure class="entry">
   <blockquote>“All great events hang by a single thread. The clever man takes advantage of everything, neglects nothing that may give him some added opportunity; the less clever man, by neglecting one thing, sometimes misses everything.”</blockquote>
   <figcaption>Napoleon Bonaparte</figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“Love knows not its own depth until the hour of separation.”</blockquote>
-  <figcaption>Kahlil Gibran, <cite>The Prophet</cite></figcaption>
-</figure>
-<figure class="entry">
   <blockquote>“It's kind of fun to do the impossible.”</blockquote>
   <figcaption>Walt Disney</figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction.”</blockquote>
-  <figcaption>Bhagavad Gita, <cite>2.47</cite></figcaption>
 </figure>
 <figure class="entry">
   <blockquote>“We are what we repeatedly do. Excellence, then, is not an act, but a habit.”</blockquote>
@@ -62,18 +41,55 @@ permalink: /quotes.html
   <figcaption>Phil Knight, <cite>Shoe Dog</cite></figcaption>
 </figure>
 <figure class="entry">
+  <blockquote>“Sometimes all you need is twenty seconds of insane courage.”</blockquote>
+  <figcaption>Benjamin Mee, <cite>We Bought a Zoo</cite></figcaption>
+</figure>
+
+### Duty and potential
+
+<figure class="entry">
+  <blockquote>“If you do not realise your potential, you give up your duty and your honour. People will speak of your disgrace forever, and for one who knew what they could be, dishonour is worse than death.”</blockquote>
+  <figcaption>After Bhagavad Gita, <cite>2.33 and 2.34</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction.”</blockquote>
+  <figcaption>Bhagavad Gita, <cite>2.47</cite></figcaption>
+</figure>
+<figure class="entry">
   <blockquote>“A person is made of their beliefs. As he believes, so he is.<br><br>So do your work steady in yourself, letting go of attachment, being same in success and in failure. This evenness of mind is called yoga.<br><br>Hold pleasure and pain, gain and loss, victory and defeat as one, and do what is yours to do.<br><br>On this path no effort is ever lost. For one who does good, there is no ruin, in this world or the next.”</blockquote>
   <figcaption>Bhagavad Gita, <cite>17.3, 2.48, 2.38, 2.40 and 6.40</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“You accept the fate you think you deserve.”</blockquote>
+  <figcaption>After Stephen Chbosky's “We accept the love we think we deserve”</figcaption>
+</figure>
+
+### Time and change
+
+<figure class="entry">
+  <blockquote>“We didn't choose this room or this music, but now that we're here, let's dance.”</blockquote>
+  <figcaption>Stephen King</figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“Let everything happen to you: beauty and terror. Just keep going. No feeling is final.”</blockquote>
+  <figcaption>Rainer Maria Rilke, <cite>Book of Hours</cite></figcaption>
 </figure>
 <figure class="entry">
   <blockquote>“No man ever steps in the same river twice, for it's not the same river and he's not the same man.”</blockquote>
   <figcaption>Heraclitus</figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“What is suffering, if not faith persevering?”</blockquote>
-  <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
+  <blockquote>“The days are long but the decades are short.”</blockquote>
+  <figcaption>Sam Altman, <cite>The days are long but the decades are short</cite></figcaption>
+</figure>
+
+### Love and suffering
+
+<figure class="entry">
+  <blockquote>“Love knows not its own depth until the hour of separation.”</blockquote>
+  <figcaption>Kahlil Gibran, <cite>The Prophet</cite></figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“If you do not realise your potential, you give up your duty and your honour. People will speak of your disgrace forever, and for one who knew what they could be, dishonour is worse than death.”</blockquote>
-  <figcaption>After Bhagavad Gita, <cite>2.33 and 2.34</cite></figcaption>
+  <blockquote>“What is suffering, if not faith persevering?”</blockquote>
+  <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
 </figure>
