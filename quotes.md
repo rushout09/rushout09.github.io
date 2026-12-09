@@ -69,3 +69,7 @@ permalink: /quotes.html
   <blockquote>“No man ever steps in the same river twice, for it's not the same river and he's not the same man.”</blockquote>
   <figcaption>Heraclitus</figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“What is suffering, if not faith persevering?”</blockquote>
+  <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
+</figure>
