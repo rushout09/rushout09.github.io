@@ -73,3 +73,7 @@ permalink: /quotes.html
   <blockquote>“What is suffering, if not faith persevering?”</blockquote>
   <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“If you do not realise your potential, you give up your duty and your honour. People will speak of your disgrace forever, and for one who knew what they could be, dishonour is worse than death.”</blockquote>
+  <figcaption>After Bhagavad Gita, <cite>2.33 and 2.34</cite></figcaption>
+</figure>
