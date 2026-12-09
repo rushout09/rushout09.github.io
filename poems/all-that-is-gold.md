@@ -4,7 +4,7 @@ layout: default
 permalink: /poems/all-that-is-gold.html
 ---
 
-<p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a> · <a href="{{ '/poems.html' | relative_url }}">Poems and speeches</a></p>
+<p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a> · <a href="{{ '/poems.html' | relative_url }}">Poems, blogs and speeches</a></p>
 
 <style>
   .poem-title { margin-bottom: 0.25rem; }

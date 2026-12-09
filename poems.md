@@ -1,17 +1,24 @@
 ---
-title: "Poems and speeches"
+title: "Poems, blogs and speeches"
 layout: default
 permalink: /poems.html
 ---
 
 <p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a></p>
 
-## Poems and speeches
+## Poems, blogs and speeches
 
 ### Poems
 
 - [If]({{ '/poems/if.html' | relative_url }}), Rudyard Kipling.
 - [All That Is Gold Does Not Glitter]({{ '/poems/all-that-is-gold.html' | relative_url }}), J. R. R. Tolkien.
+
+### Blogs
+
+- [The Merge](https://blog.samaltman.com/the-merge), Sam Altman.
+- [The days are long but the decades are short](https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short), Sam Altman.
+- [Productivity](https://blog.samaltman.com/productivity), Sam Altman.
+- [How To Be Successful](https://blog.samaltman.com/how-to-be-successful), Sam Altman.
 
 ### Speeches
 
