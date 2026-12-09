@@ -71,6 +71,10 @@ permalink: /quotes.html
   <blockquote>“What is suffering, if not faith persevering?”</blockquote>
   <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“If death is not the end, then why fear death?”</blockquote>
+  <figcaption>After Piyush Mishra, <cite>Aarambh Hai Prachand</cite> (<cite>Gulaal</cite>, 2009)</figcaption>
+</figure>
 
 ### Love, time and change
 
