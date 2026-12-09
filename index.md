@@ -13,13 +13,10 @@ On the side, I run [Sareeviz](https://sareeviz.com), which makes AI photos and v
 I also help run my family's textile weaving factory.
 
 <ul class="index-list">
-  <li><a href="{{ '/writing.html' | relative_url }}">Writing</a></li>
-  <li><a href="{{ '/vlogs.html' | relative_url }}">Vlogs</a></li>
+  <li><a href="{{ '/writing.html' | relative_url }}">Writing and vlogs</a></li>
   <li><a href="{{ '/photos.html' | relative_url }}">Photos</a></li>
-  <li><a href="{{ '/books.html' | relative_url }}">Books</a></li>
-  <li><a href="{{ '/movies.html' | relative_url }}">Movies</a></li>
-  <li><a href="{{ '/speeches.html' | relative_url }}">Speeches</a></li>
+  <li><a href="{{ '/books.html' | relative_url }}">Books and movies</a></li>
+  <li><a href="{{ '/poems.html' | relative_url }}">Poems and speeches</a></li>
   <li><a href="{{ '/quotes.html' | relative_url }}">Quotes</a></li>
-  <li><a href="{{ '/poems.html' | relative_url }}">Poems</a></li>
   <li><a href="https://rushout09.github.io/sky-cam/">Sky Cam</a></li>
 </ul>

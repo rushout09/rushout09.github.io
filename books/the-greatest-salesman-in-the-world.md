@@ -4,7 +4,7 @@ layout: default
 permalink: /books/the-greatest-salesman-in-the-world.html
 ---
 
-<p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a> · <a href="{{ '/books.html' | relative_url }}">Books</a></p>
+<p><a class="site-name" href="{{ '/' | relative_url }}">Rushabh Agarwal</a> · <a href="{{ '/books.html' | relative_url }}">Books and movies</a></p>
 
 <style>
   .book-title { margin-bottom: 0.25rem; }
