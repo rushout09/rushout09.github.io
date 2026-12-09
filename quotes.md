@@ -73,7 +73,7 @@ permalink: /quotes.html
 </figure>
 <figure class="entry">
   <blockquote>“If death is not the end, then why fear death?”</blockquote>
-  <figcaption>After Piyush Mishra, <cite>Aarambh Hai Prachand</cite> (<cite>Gulaal</cite>, 2009)</figcaption>
+  <figcaption>After Bhagavad Gita, <cite>2.20 and 2.27</cite>, as Piyush Mishra put it in <cite>Aarambh Hai Prachand</cite></figcaption>
 </figure>
 
 ### Love, time and change
