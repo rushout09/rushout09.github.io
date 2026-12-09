@@ -52,7 +52,7 @@ permalink: /quotes.html
 ### Duty and potential
 
 <figure class="entry">
-  <blockquote>“If you do not realise your potential, you give up your duty and your honour. People will speak of your disgrace forever, and for one who knew what they could be, dishonour is worse than death.”</blockquote>
+  <blockquote>“If you do not realise your potential and fight this battle, you give up your duty and your honour. People will speak of your disgrace forever, and for one who knew what they could be, dishonour is worse than death.”</blockquote>
   <figcaption>After Bhagavad Gita, <cite>2.33 and 2.34</cite></figcaption>
 </figure>
 <figure class="entry">
