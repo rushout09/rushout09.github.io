@@ -19,6 +19,12 @@ permalink: /poems.html
 - [The days are long but the decades are short](https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short), Sam Altman.
 - [Productivity](https://blog.samaltman.com/productivity), Sam Altman.
 - [How To Be Successful](https://blog.samaltman.com/how-to-be-successful), Sam Altman.
+- [Elon Musk: The World's Raddest Man (series introduction)](https://waitbutwhy.com/2015/05/elon-musk-introduction.html), Tim Urban. Part 1 of his Elon Musk series on Wait But Why.
+- [How Tesla Will Change the World](https://waitbutwhy.com/2015/06/how-tesla-will-change-your-life.html), Tim Urban. Part 2.
+- [How (and Why) SpaceX Will Colonize Mars](https://waitbutwhy.com/2015/08/how-and-why-spacex-will-colonize-mars.html), Tim Urban. Part 3.
+- [The Cook and the Chef: Musk's Secret Sauce](https://waitbutwhy.com/2015/11/the-cook-and-the-chef-musks-secret-sauce.html), Tim Urban. Part 4.
+- [SpaceX's Big F\*\*\*ing Rocket: The Full Story](https://waitbutwhy.com/2016/09/spacexs-big-fking-rocket-the-full-story.html), Tim Urban.
+- [Neuralink and the Brain's Magical Future](https://waitbutwhy.com/2017/04/neuralink.html), Tim Urban.
 
 ### Speeches
 

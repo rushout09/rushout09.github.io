@@ -15,6 +15,7 @@ permalink: /books.html
 - [Steve Jobs](https://www.goodreads.com/book/show/11084145-steve-jobs), Walter Isaacson.
 - [The Greatest Salesman in the World](https://www.goodreads.com/book/show/356896.The_Greatest_Salesman_in_the_World), Og Mandino. [My notes]({{ '/books/the-greatest-salesman-in-the-world.html' | relative_url }}).
 - [7 Powers](https://www.goodreads.com/book/show/32816087-7-powers), Hamilton Helmer.
+- [Make Something Wonderful](https://book.stevejobsarchive.com/), Steve Jobs in his own words, from the Steve Jobs Archive.
 
 ### Movies
 
