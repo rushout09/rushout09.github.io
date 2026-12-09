@@ -56,12 +56,8 @@ permalink: /quotes.html
   <figcaption>After Bhagavad Gita, <cite>2.33 and 2.34</cite></figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction.”</blockquote>
-  <figcaption>Bhagavad Gita, <cite>2.47</cite></figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“A person is made of their beliefs. As he believes, so he is.<br><br>So do your work steady in yoga, letting go of attachment, being same in success and in failure. This evenness of mind is called yoga.<br><br>Hold pleasure and pain, gain and loss, victory and defeat as one, and do what is yours to do. This excellence in action is called yoga.<br><br>On this path no effort is ever lost. For one who has started on it, there is no ruin, in this world or the next.”</blockquote>
-  <figcaption>Bhagavad Gita, <cite>17.3, 2.48, 2.38, 2.50, 2.40 and 6.40</cite></figcaption>
+  <blockquote>“A person is made of their beliefs. As he believes, so he is.<br><br>You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction.<br><br>So do your work steady in yoga, letting go of attachment, being same in success and in failure. This evenness of mind is called yoga.<br><br>Hold pleasure and pain, gain and loss, victory and defeat as one, and do what is yours to do. This excellence in action is called yoga.<br><br>On this path no effort is ever lost. For one who has started on it, there is no ruin, in this world or the next.”</blockquote>
+  <figcaption>Bhagavad Gita, <cite>17.3, 2.47, 2.48, 2.38, 2.50, 2.40 and 6.40</cite></figcaption>
 </figure>
 <figure class="entry">
   <blockquote>“You accept the fate you think you deserve.”</blockquote>
