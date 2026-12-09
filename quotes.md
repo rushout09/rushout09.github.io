@@ -44,6 +44,10 @@ permalink: /quotes.html
   <blockquote>“Sometimes all you need is twenty seconds of insane courage.”</blockquote>
   <figcaption>Benjamin Mee, <cite>We Bought a Zoo</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“The days are long but the decades are short.”</blockquote>
+  <figcaption>Sam Altman, <cite>The days are long but the decades are short</cite></figcaption>
+</figure>
 
 ### Duty and potential
 
@@ -63,8 +67,12 @@ permalink: /quotes.html
   <blockquote>“You accept the fate you think you deserve.”</blockquote>
   <figcaption>After Stephen Chbosky's “We accept the love we think we deserve”</figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“What is suffering, if not faith persevering?”</blockquote>
+  <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
+</figure>
 
-### Time and change
+### Love, time and change
 
 <figure class="entry">
   <blockquote>“We didn't choose this room or this music, but now that we're here, let's dance.”</blockquote>
@@ -79,17 +87,6 @@ permalink: /quotes.html
   <figcaption>Heraclitus</figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“The days are long but the decades are short.”</blockquote>
-  <figcaption>Sam Altman, <cite>The days are long but the decades are short</cite></figcaption>
-</figure>
-
-### Love and suffering
-
-<figure class="entry">
   <blockquote>“Love knows not its own depth until the hour of separation.”</blockquote>
   <figcaption>Kahlil Gibran, <cite>The Prophet</cite></figcaption>
-</figure>
-<figure class="entry">
-  <blockquote>“What is suffering, if not faith persevering?”</blockquote>
-  <figcaption>After Vision's “What is grief, if not love persevering?” in <cite>WandaVision</cite></figcaption>
 </figure>
