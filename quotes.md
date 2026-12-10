@@ -75,6 +75,14 @@ permalink: /quotes.html
   <blockquote>“A true archer sees nothing but his target. In this life there are many distractions. Family, friends, enemies, lovers. Let nothing distract you from your goal. Your ability to focus is your greatest weapon. Use it and become a true archer.<br><br>You don't just accept what I give you. You seek every lesson. You look for new ways to learn and you don't even do it for yourself. You do it for dharma. Such a quality is called excellence.”</blockquote>
   <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“We can learn a lot about a person's character by seeing how they react to danger. This life is full of crises, Arjun. Crises and disasters and unexpected events. You cannot afford to be unprepared. As princes, the fate of others depends on your ability to know what to do. Only then will you be princes worthy of ruling. Only then will you serve dharma.”</blockquote>
+  <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“Fear is a powerful emotion. It can turn a man from his family, his people, his dharma. It can make him a coward. You and your brothers, Arjun, are warriors and warriors cannot be cowards. Conquer this fear and then no matter what happens in life, you will never turn from the path of dharma.”</blockquote>
+  <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
+</figure>
 
 ### Love, time and change
 
