@@ -71,6 +71,10 @@ permalink: /quotes.html
   <blockquote>“If death is not the end, then why fear death?”</blockquote>
   <figcaption>After Bhagavad Gita, <cite>2.20 and 2.27</cite>, as Piyush Mishra put it in <cite>Aarambh Hai Prachand</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“You don't just accept what I give you. You seek every lesson. You look for new ways to learn and you don't even do it for yourself. You do it for dharma. Such a quality is called excellence.”</blockquote>
+  <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
+</figure>
 
 ### Love, time and change
 
