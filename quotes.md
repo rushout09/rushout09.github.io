@@ -72,7 +72,7 @@ permalink: /quotes.html
   <figcaption>After Bhagavad Gita, <cite>2.20 and 2.27</cite>, as Piyush Mishra put it in <cite>Aarambh Hai Prachand</cite></figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“You don't just accept what I give you. You seek every lesson. You look for new ways to learn and you don't even do it for yourself. You do it for dharma. Such a quality is called excellence.”</blockquote>
+  <blockquote>“A true archer sees nothing but his target. In this life there are many distractions. Family, friends, enemies, lovers. Let nothing distract you from your goal. Your ability to focus is your greatest weapon. Use it and become a true archer.<br><br>You don't just accept what I give you. You seek every lesson. You look for new ways to learn and you don't even do it for yourself. You do it for dharma. Such a quality is called excellence.”</blockquote>
   <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
 </figure>
 
