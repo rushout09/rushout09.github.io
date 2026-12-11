@@ -37,8 +37,8 @@ permalink: /quotes.html
   <figcaption>Will Durant, summing up Aristotle, <cite>The Story of Philosophy</cite></figcaption>
 </figure>
 <figure class="entry">
-  <blockquote>“If you miss one day, it takes you two days to get back to where you were.” … “I got 52 extra days each year than anybody else had.”</blockquote>
-  <figcaption>Michael Phelps, who trained every day, Sundays included, for five years, on Dubai Eye Sport (2017)</figcaption>
+  <blockquote>“If you miss one day, it takes you two days to get back to where you were.” … “I trained every single day for 365 days a year. You do that math; that's 52 full days—all those Sundays—that I had up on my competition.”</blockquote>
+  <figcaption>Michael Phelps</figcaption>
 </figure>
 <figure class="entry">
   <blockquote>“The cowards never started and the weak died along the way.”</blockquote>
