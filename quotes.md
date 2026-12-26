@@ -52,6 +52,10 @@ permalink: /quotes.html
   <blockquote>“The days are long but the decades are short.”</blockquote>
   <figcaption>Sam Altman, <cite>The days are long but the decades are short</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“Make mistakes of ambition and not mistakes of sloth.”</blockquote>
+  <figcaption>Attributed to Niccolò Machiavelli</figcaption>
+</figure>
 
 ### Duty and potential
 
