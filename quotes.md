@@ -95,6 +95,14 @@ permalink: /quotes.html
   <blockquote>“Fear is a powerful emotion. It can turn a man from his family, his people, his dharma. It can make him a coward. You and your brothers, Arjun, are warriors and warriors cannot be cowards. Conquer this fear and then no matter what happens in life, you will never turn from the path of dharma.”</blockquote>
   <figcaption>Drona to Arjun, in Swami Mukundananda's <cite>Mahabharat: The Story of Virtue and Dharma</cite></figcaption>
 </figure>
+<figure class="entry">
+  <blockquote>“A man's worth is no greater than the worth of his ambitions.”</blockquote>
+  <figcaption>Marcus Aurelius, <cite>Meditations</cite> 7.3, translated by Maxwell Staniforth</figcaption>
+</figure>
+<figure class="entry">
+  <blockquote>“Life shrinks or expands in proportion to one's courage.”</blockquote>
+  <figcaption>Anaïs Nin</figcaption>
+</figure>
 
 ### Love, time and change
 
