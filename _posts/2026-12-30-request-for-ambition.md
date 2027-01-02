@@ -104,6 +104,6 @@ If we could make flying and space travel real, why should teleportation stay sci
 
 ### 6. What are you building?
 
-This one is open. Tell me what you are building.
+This one is open. It can be a research problem in science or maths, or anything ambitious you are passionate about. Tell me what you are building.
 
-If you are building something that people think is crazy and a mistake, I would like to talk to you. There is no form. Just email me directly at [rushabh@sareeviz.com](mailto:rushabh@sareeviz.com) with what you have been working on and a little evidence of your ambition.
+If you are working on something that people think is crazy, I would love to talk to you. There is no form. Just email me directly at [rushabh@sareeviz.com](mailto:rushabh@sareeviz.com) with what you have been working on and a little evidence of your ambition. It would be great if you include your socials, like Twitter, LinkedIn, GitHub or your research.
