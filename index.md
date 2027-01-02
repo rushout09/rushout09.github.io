@@ -14,6 +14,8 @@ On the side, I run [Sareeviz](https://sareeviz.com), which makes AI photos and v
 
 I also help run my family's textile manufacturing unit.
 
+Previously [sold Vedvaani to BrahmVeda Ventures](https://india.entrepreneur.com/news-and-trends/brahmveda-ventures-acquires-vedvaani-to-pioneer-ai-driven/482668).
+
 <ul class="index-list">
   <li><a href="{{ '/writing.html' | relative_url }}">Writing and vlogs</a></li>
   <li><a href="{{ '/photos.html' | relative_url }}">Photos</a></li>
