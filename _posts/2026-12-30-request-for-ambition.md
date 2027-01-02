@@ -41,7 +41,7 @@ The change in how we make knowledge autonomous and actionable with AI is acceler
 
 In 2026, Indian startups have shifted focus towards enterprise AI, manufacturing, data centres, defence, space and AI hardware. The rationale is that these areas offer stronger barriers to entry through capital requirements and domain-specific knowledge.
 
-This is especially appealing when it feels like we're already living in the singularity, where a handful of (mostly US/China-based) large language companies (LLCs) will pursue humanity's more ambitious problems that expand individual capacity and build foundational horizontal layers on which new domain-specific verticals will be built.
+This is especially appealing when it feels like we're already living in the singularity, where a handful of (mostly US/China-based) large language companies (LLCs) will pursue humanity's more ambitious problems that expand individual capacity and build foundational layers on which new domain-specific verticals will be built.
 
 Still, I would like to make a mistake of ambition and take a bet on India's tech future.
 
@@ -52,9 +52,11 @@ I am going to take a part of the revenue from SareeViz and put it into bringing 
 3. Financial assistance (Stipend)
 4. Environment (a gc full of smart, ambitious people)
 
-The goal is not just to do research but to commercialise it into a product and make sure it reaches the consumer. Otherwise, it's a waste of our potential and talent.
+There are 5 open slots.
 
-Here are some of the more ambitious problems I would love to be a part of solving in the next decade. Some of them have already started accelerating, like Brain-AI interface and robotic butlers, but are yet to be commercialised, and some have just begun to look possible with advancements in the sciences and maths. I call them mistakes of ambition.
+The goal is not just research, but turning it into affordable products that enable people to do more. Otherwise, it's a waste of our potential and talent.
+
+Here are some of the more ambitious problems I would love to be a part of solving in the next decade. Some of them have already started accelerating but are yet to be commercialised, and some have just begun to look possible with advancements in the sciences and maths. I call them mistakes of ambition.
 
 ## **Mistakes of ambition**
 
