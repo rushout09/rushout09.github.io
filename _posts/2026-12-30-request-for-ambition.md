@@ -45,7 +45,7 @@ This is especially appealing when it feels like we're already living in the sing
 
 Still, I would like to make a mistake of ambition and take a bet on India's tech future.
 
-I am going to take a part of the revenue from SareeViz and put it into bringing a small group of the smartest and most ambitious minds into a research lab and providing them with access to:
+I am taking a part of the revenue from SareeViz and putting it into bringing a small group of the smartest and most ambitious minds into a research lab and providing them with access to:
 
 1. Intelligence (Claude/ChatGPT Max plan)
 2. Compute (GCP credits)
