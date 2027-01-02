@@ -33,21 +33,32 @@ Think about the capabilities an individual has today.
 
 But most of these powers exist behind a screen. Our physical existence hasn't quite caught up.
 
-Here are five mistakes of ambition I'd love to make over the next 20 years.
+This might be the year that changes.
 
-## **Five mistakes of ambition**
+The change in how we make knowledge autonomous and actionable with AI is accelerating human progress on a non-linear scale once again.
 
-### 1. Teleportation
+## **A request for non-linear ambition**
 
-![Doraemon's Anywhere Door](/assets/images/request-for-ambition/anywhere-door.jpg)
+In 2026, Indian startups have shifted focus towards enterprise AI, manufacturing, data centres, defence, space and AI hardware. The rationale is that these areas offer stronger barriers to entry through capital requirements and domain-specific knowledge.
 
-Imagine opening a door to anywhere.
+This is especially appealing when it feels like we're already living in the singularity, where a handful of (mostly US/China-based) large language companies (LLCs) will pursue humanity's more ambitious problems that expand individual capacity and build foundational horizontal layers on which new domain-specific verticals will be built.
 
-For most of human history, flying belonged to mythology and imagination. Then came powered aircraft, commercial aviation and eventually spaceflight. Humans went from struggling to leave the ground to walking on the Moon.
+Still, I would like to make a mistake of ambition and take a bet on India's tech future.
 
-If we could make flying and space travel real, why should teleportation stay science fiction?
+I am going to take a part of the revenue from SareeViz and put it into bringing a small group of the smartest and most ambitious minds into a research lab and providing them with access to:
 
-### 2. Unlimited energy
+1. Intelligence (Claude/ChatGPT Max plan)
+2. Compute (GCP credits)
+3. Financial assistance (Stipend)
+4. Environment (a gc full of smart, ambitious people)
+
+The goal is not just to do research but to commercialise it into a product and make sure it reaches the consumer. Otherwise, it's a waste of our potential and talent.
+
+Here are some of the more ambitious problems I would love to be a part of solving in the next decade. Some of them have already started accelerating, like Brain-AI interface and robotic butlers, but are yet to be commercialised, and some have just begun to look possible with advancements in the sciences and maths. I call them mistakes of ambition.
+
+## **Mistakes of ambition**
+
+### 1. Unlimited energy
 
 ![Left: an old woman sees a light bulb, captioned Bijli. Right: Doctor Octopus, captioned The power of the sun in the palm of my hand](/assets/images/request-for-ambition/bijli-power-of-the-sun.jpg)
 
@@ -55,13 +66,21 @@ We've already seen how electricity transformed human civilisation. Nuclear energ
 
 What if the next breakthrough is a compact source of clean, affordable energy, enough to power everything from homes and offices to factories and data centres?
 
-### 3. Brain-AI Interface: Extending the human mind and body
+### 2. Brain-AI Interface: Extending the human mind and body
 
 ![Iron Man's Mark III suit-up](/assets/images/request-for-ambition/suit-up.jpg)
 
 Imagine a direct interface between your brain and your personal AI. It would reduce the friction between thought and action. You could call someone, look up information or get work done without touching a screen or uttering a word.
 
 Then extend the body. Control robotic arms, lift things with superhuman strength or fly in a personal suit, just by thinking. Add sensory extensions that let you experience information from sensors that our natural bodies cannot detect.
+
+### 3. A robotic butler
+
+![Irona from Richie Rich](/assets/images/request-for-ambition/personal-robot.jpg)
+
+We have robotic vacuums occasionally getting lost while mapping our homes and AI agents writing sloppy code for us.
+
+What if everyone had their own personal robot? One that could move around, hold things, cook, clean, take photographs and handle everyday chores.
 
 ### 4. A machine that understands your body and makes what it needs
 
@@ -71,18 +90,18 @@ During the Renaissance, Leonardo da Vinci dissected human bodies to understand h
 
 What if we could bring all of this together in one machine? Step inside, and it scans your body, identifies diseases and nutritional deficiencies, and prepares the exact medicine, supplements or nutrition your body needs.
 
-### 5. A personal robot
+### 5. Teleportation
 
-![Irona from Richie Rich](/assets/images/request-for-ambition/personal-robot.jpg)
+![Doraemon's Anywhere Door](/assets/images/request-for-ambition/anywhere-door.jpg)
 
-We have robotic vacuums occasionally getting lost while mapping our homes and AI agents writing sloppy code for us.
+Imagine opening a door to anywhere.
 
-What if everyone had their own personal robot? One that could move around, hold things, cook, clean, take photographs and handle everyday chores.
+For most of human history, flying belonged to mythology and imagination. Then came powered aircraft, commercial aviation and eventually spaceflight. Humans went from struggling to leave the ground to walking on the Moon.
 
-## **A request for ambition**
+If we could make flying and space travel real, why should teleportation stay science fiction?
 
-In 2026, Indian startups have shifted focus towards enterprise AI, manufacturing, data centres, defence, space and AI hardware. The rationale is that these areas offer stronger barriers to entry through capital requirements and domain-specific knowledge. 
+### 6. What are you building?
 
-This is especially appealing when it feels like we're already living in the singularity, where a handful of (mostly US/China-based) large language companies (LLCs) will pursue humanity's more ambitious problems. The rest of us can find something domain-specific to work on.
+This one is open. Tell me what you are building.
 
-Still, I'd like to make these ambitious mistakes rather than just solving for money or enterprise. The future is too exciting to leave in the hands of a few LLCs. That would certainly be a mistake of sloth.
+If you are building something that people think is crazy and a mistake, I would like to talk to you. There is no form. Just email me directly at [rushabh@sareeviz.com](mailto:rushabh@sareeviz.com) with what you have been working on and a little evidence of your ambition.
