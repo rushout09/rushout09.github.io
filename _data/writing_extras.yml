@@ -1,5 +1,4 @@
-# Pages that are not posts but belong in the Writing and vlogs list, newest first.
-# day (YYYYMMDD) places each one among the posts.
+# Pages that are not posts, shown under "Notes and vlogs" on the Writing and vlogs page, in this order (newest first).
 - title: "Games for road trips and friends"
   url: /notes/games-for-road-trips-and-friends.html
   day: "20261210"
