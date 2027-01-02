@@ -1,8 +1,10 @@
 ---
 title: "Request for Ambition"
+description: "Life shrinks or expands in proportion to one's ambition."
+image: /assets/images/request-for-ambition/cover.jpg
 ---
 
-Life shrinks or expands in proportion to one's ambition.
+![Life shrinks or expands in proportion to one's ambition.](/assets/images/request-for-ambition/cover.jpg)
 
 Looking back, I've made a few ambitious bets. I left my job to experiment with ideas and built a couple of products I'm proud of. But even so, I feel like I've made more mistakes of sloth than mistakes of ambition.
 
