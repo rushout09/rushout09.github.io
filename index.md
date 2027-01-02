@@ -6,7 +6,7 @@ title: "Rushabh Agarwal"
 
 ## About
 
-Starting a [small research lab]({{ '/2026/12/30/request-for-ambition.html' | relative_url }}) for crazy, ambitious ideas. 5 slots open.
+Starting a [small research lab]({{ '/2026/12/30/request-for-ambition.html' | relative_url }}) for ambitious ideas. 5 slots open.
 
 I live in India and have recently started exploring Brain-AI interfaces.
 
