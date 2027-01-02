@@ -25,7 +25,11 @@ Every new generation of information technology has helped humanity expand its im
 - The internet made knowledge searchable and globally accessible.
 - LLMs are making knowledge interactive and increasingly actionable.
 
-Think about the capabilities an individual has today. You can access almost all recorded human knowledge, making you almost omniscient. You can have a face-to-face conversation with someone on the other side of the world, making you almost omnipresent. And you can use tools that let you create things that once required entire teams, making you increasingly omnipotent.
+Think about the capabilities an individual has today.
+
+- You can access almost all recorded human knowledge, making you almost omniscient.
+- You can have a face-to-face conversation with someone on the other side of the world, making you almost omnipresent.
+- You can use tools that let you create things that once required entire teams, making you increasingly omnipotent.
 
 But most of these powers exist behind a screen. Our physical existence hasn't quite caught up.
 
@@ -77,8 +81,8 @@ What if everyone had their own personal robot? One that could move around, hold 
 
 ## **A request for ambition**
 
-In 2026, startups have shifted focus towards enterprise AI, manufacturing, data centres, defence, space and AI hardware. The rationale is that these areas offer stronger barriers to entry through capital requirements and domain-specific knowledge. 
+In 2026, Indian startups have shifted focus towards enterprise AI, manufacturing, data centres, defence, space and AI hardware. The rationale is that these areas offer stronger barriers to entry through capital requirements and domain-specific knowledge. 
 
-This is especially appealing when it feels like we're already living in the singularity, where a handful of large language companies (LLCs) will pursue humanity's more ambitious problems. The rest of us can find something domain-specific to work on.
+This is especially appealing when it feels like we're already living in the singularity, where a handful of (mostly US/China-based) large language companies (LLCs) will pursue humanity's more ambitious problems. The rest of us can find something domain-specific to work on.
 
 Still, I'd like to make these ambitious mistakes rather than just solving for money or enterprise. The future is too exciting to leave in the hands of a few LLCs. That would certainly be a mistake of sloth.
